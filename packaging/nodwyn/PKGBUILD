@@ -1,6 +1,6 @@
 # Maintainer: Francisco Claude-Faust <fclaude@recoded.cl>
 pkgname=nodwyn
-pkgver=0.1.19
+pkgver=0.1.22
 pkgrel=1
 pkgdesc='Personal coding agent with a native desktop console'
 arch=('x86_64')
@@ -9,7 +9,7 @@ license=('Apache-2.0')
 options=('!strip' '!debug')
 depends=('git' 'ca-certificates' 'gtk3' 'webkit2gtk-4.1' 'libayatana-appindicator' 'libnotify' 'xdg-utils' 'hicolor-icon-theme' 'desktop-file-utils')
 source=("https://github.com/fclaude/nodwyn/releases/download/v${pkgver}/nodwyn-linux-amd64-desktop.tar.gz")
-sha256sums=('ae574e766da8e5977d72adb61895acea24e8331f05395cff6ce61ae68a9732f9')
+sha256sums=('eac9e65e247a8f05d0976c84ecfcfae67d00d7c6d8ff755382b6637abeb0e4ca')
 
 package() {
     install -Dm755 nodwyn "${pkgdir}/usr/bin/nodwyn"

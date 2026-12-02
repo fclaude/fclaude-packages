@@ -99,22 +99,22 @@
     },
     {
       "package": "nodwyn",
-      "version": "0.1.19",
+      "version": "0.1.22",
       "arch": "amd64",
       "format": "tar.gz",
-      "url": "https://github.com/fclaude/nodwyn/releases/download/v0.1.19/nodwyn-linux-amd64-desktop.tar.gz",
-      "sha256": "ae574e766da8e5977d72adb61895acea24e8331f05395cff6ce61ae68a9732f9",
-      "source_sha": "921aae2b91552fc521aaae1b8a77d4c1f7479e45",
+      "url": "https://github.com/fclaude/nodwyn/releases/download/v0.1.22/nodwyn-linux-amd64-desktop.tar.gz",
+      "sha256": "eac9e65e247a8f05d0976c84ecfcfae67d00d7c6d8ff755382b6637abeb0e4ca",
+      "source_sha": "fc1c057e7891242dc7dca8a5e0b955b3c6649bc0",
       "native": true
     },
     {
       "package": "nodwyn",
-      "version": "0.1.19",
+      "version": "0.1.22",
       "arch": "arm64",
       "format": "tar.gz",
-      "url": "https://github.com/fclaude/nodwyn/releases/download/v0.1.19/nodwyn-linux-arm64.tar.gz",
-      "sha256": "15447aaa539de05660af20c431d1c84f268bc56a3103038dc5044cbebd6467d6",
-      "source_sha": "921aae2b91552fc521aaae1b8a77d4c1f7479e45",
+      "url": "https://github.com/fclaude/nodwyn/releases/download/v0.1.22/nodwyn-linux-arm64.tar.gz",
+      "sha256": "976fa3a1df1dcb378e95c210805224987ecf3fc8c6bdf35bfe0fae5cbb30f14b",
+      "source_sha": "fc1c057e7891242dc7dca8a5e0b955b3c6649bc0",
       "native": false
     }
   ]
