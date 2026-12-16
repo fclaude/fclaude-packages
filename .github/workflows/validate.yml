@@ -111,7 +111,9 @@ jobs:
           # The command on PATH runs the app's own executable, and it is the
           # webview build: only that one holds the desktop bridge's script.
           test "$(nodwyn version)" = 'nodwyn 2eb63a36a4f6567b432b3c9e43f1fc3e0c5ffedc'
-          strings "$app/Contents/MacOS/nodwyn" | grep -q main.desktopScript
+          # grep reads all of strings' output: -q would stop at the first
+          # match, and pipefail would then fail on strings' broken pipe.
+          strings "$app/Contents/MacOS/nodwyn" | grep main.desktopScript >/dev/null
       - name: Install and verify Dinoscript
         run: |
           brew install --cask fclaude/fclaude-packages/dinoscript
