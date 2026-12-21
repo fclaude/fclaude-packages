@@ -1,6 +1,6 @@
 cask "nodwyn" do
-  version "0.1.25"
-  sha256 "94016e679aa3013aff9a25f4160621d6e2870b992c89f89a5cb3c9add3f66575"
+  version "0.1.26"
+  sha256 "82c0bfb60217a3cd14e9815eec23a52c04f8a21e25ac59b3219d590d8d1bd7fa"
 
   url "https://github.com/fclaude/nodwyn/releases/download/v#{version}/Nodwyn-macos-universal.zip"
   name "Nodwyn"

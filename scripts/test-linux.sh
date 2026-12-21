@@ -35,7 +35,7 @@ brote-lsp --version
 coigue --version
 hoot --version
 nodwyn_version=$(nodwyn version)
-test "${nodwyn_version}" = 'nodwyn 3455016ee0899558ce8bea98feb7db1efb702da4'
+test "${nodwyn_version}" = 'nodwyn d5eba70eb4293dcb21beae6be685338c83f1ce55'
 test -x /usr/bin/nodwyn-egress
 test -f /usr/share/doc/nodwyn/copyright
 test -f /usr/share/doc/nodwyn/NOTICE
@@ -59,8 +59,8 @@ python3 - <<'PY'
 import json
 from pathlib import Path
 metadata = json.loads(Path('/usr/share/nodwyn/github-release.json').read_text())
-assert metadata['source_sha'] == '3455016ee0899558ce8bea98feb7db1efb702da4'
-assert metadata['version'] == '0.1.25'
+assert metadata['source_sha'] == 'd5eba70eb4293dcb21beae6be685338c83f1ce55'
+assert metadata['version'] == '0.1.26'
 PY
 hoot --print-keymap >/tmp/hoot-keymap.md
 grep -q Quit /tmp/hoot-keymap.md
