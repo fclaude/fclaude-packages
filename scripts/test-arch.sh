@@ -11,13 +11,13 @@ cp /workspace/.cache/downloads/nodwyn-linux-amd64-desktop.tar.gz "$build/"
 chown -R builder:builder "$build"
 cd "$build"
 runuser -u builder -- makepkg --nodeps --nocheck --cleanbuild
-package=nodwyn-0.1.26-1-x86_64.pkg.tar.zst
+package=nodwyn-0.1.27-1-x86_64.pkg.tar.zst
 pacman -U --noconfirm "$package"
 for binary in nodwyn nodwyn-egress; do
   expected=$(tar -xOf nodwyn-linux-amd64-desktop.tar.gz "$binary" | sha256sum | cut -d ' ' -f 1)
   printf '%s  /usr/bin/%s\n' "$expected" "$binary" | sha256sum --check -
 done
-test "$(nodwyn version)" = 'nodwyn d5eba70eb4293dcb21beae6be685338c83f1ce55'
+test "$(nodwyn version)" = 'nodwyn 6e7e566a6c16d66e088eb3716343ca5b6d4c05c3'
 desktop-file-validate /usr/share/applications/com.nodwyn.app.desktop
 test ! -e /usr/share/icons/hicolor/scalable/apps/com.nodwyn.app.svg
 test -s /usr/share/icons/hicolor/512x512/apps/com.nodwyn.app.png
